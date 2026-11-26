@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documentação | Sistema de Cadastro de Motores - CentroWEG</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Fonte moderna e limpa para documentação técnica -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Cabeçalho Institucional -->
+    <header class="hero">
+        <div class="container">
+            <div class="badge-local">
+                <span class="dot"></span> CentroWEG • SENAI | Jaraguá do Sul - SC
+            </div>
+            <h1>Sistema de Gestão e Cadastro de Motores</h1>
+            <p class="subtitle">
+                Documentação técnica do algoritmo monolítico em Python desenvolvido para controle de ativos industriais em memória utilizando estruturas nativas de arrays.
+            </p>
+        </div>
+    </header>
+
+    <!-- Conteúdo Principal -->
+    <main class="container">
+
+        <!-- Seção de Contexto / Origem do Projeto -->
+        <section class="card context-card">
+            <div class="context-grid">
+                <div>
+                    <h2>Sobre o Desenvolvimento</h2>
+                    <p>
+                        Este projeto foi idealizado e desenvolvido durante as atividades práticas no <strong>CentroWEG</strong>, unidade educacional do <strong>SENAI</strong> integrada ao parque fabril da <strong>WEG</strong> em <strong>Jaraguá do Sul, Santa Catarina</strong>.
+                    </p>
+                    <p>
+                        O objetivo central foi aplicar lógica de programação estruturada, manipulação avançada de listas (arrays) e dicionários em Python para simular um catálogo técnico de motores elétricos industriais sem dependência de bancos de dados externos.
+                    </p>
+                </div>
+                <div class="tech-specs">
+                    <h3>Ficha Técnica</h3>
+                    <ul>
+                        <li><strong>Linguagem:</strong> Python 3 (Nativo)</li>
+                        <li><strong>Arquitetura:</strong> Monolítica (Arquivo Único)</li>
+                        <li><strong>Armazenamento:</strong> Em Memória (Array de Dicionários)</li>
+                        <li><strong>Instituição:</strong> SENAI / CentroWEG</li>
+                        <li><strong>Localidade:</strong> Jaraguá do Sul - SC</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção: Explicação da Arquitetura do Código -->
+        <section class="section-block">
+            <h2 class="section-title">Como o Código Funciona</h2>
+            <p class="section-desc">O script está dividido em quatro blocos lógicos principais que garantem a integridade dos dados e a usabilidade no terminal:</p>
+
+            <div class="cards-grid">
+                <article class="card feature-card">
+                    <div class="step-number">01</div>
+                    <h3>Estrutura de Dados em Memória</h3>
+                    <p>
+                        Em vez de um banco de dados SQL, o sistema utiliza uma lista global chamada <code>catalogo_motores</code> contendo dicionários. Cada dicionário representa um motor com chaves como <code>id</code>, <code>modelo</code>, <code>potencia_cv</code>, <code>tensao_v</code> e <code>rpm</code>, já pré-populada para testes imediatos.
+                    </p>
+                </article>
+
+                <article class="card feature-card">
+                    <div class="step-number">02</div>
+                    <h3>Validação e Tratamento de Erros</h3>
+                    <p>
+                        As funções auxiliares <code>ler_float()</code> e <code>ler_int()</code> utilizam blocos <code>try/except</code> para blindar o sistema contra entradas inválidas, impedindo valores negativos ou textos em campos numéricos (como potência e rotação).
+                    </p>
+                </article>
+
+                <article class="card feature-card">
+                    <div class="step-number">03</div>
+                    <h3>Operações CRUD com Arrays</h3>
+                    <p>
