@@ -1,0 +1,290 @@
+/* =====================================================================
+   PALETA DE CORES OFICIAL WEG & VARIÁVEIS DE DESIGN
+   ===================================================================== */
+:root {
+    --weg-blue-primary: #00579D;    /* Azul institucional WEG */
+    --weg-blue-dark: #003B6F;       /* Azul profundo para contraste e hover */
+    --weg-blue-light: #E6F0F8;      /* Azul suave para badges e destaques */
+    --weg-accent: #0095D9;          /* Azul ciano técnico de suporte */
+    --bg-page: #F4F6F9;             /* Cinza industrial claro */
+    --bg-card: #FFFFFF;             /* Branco puro */
+    --text-main: #1E293B;           /* Cinza chumbo para leitura confortável */
+    --text-muted: #526071;          /* Cinza secundário */
+    --border-color: #DCE3EC;        /* Borda sutil */
+    --code-bg: #0F172A;             /* Fundo escuro para blocos de código */
+}
+
+/* =====================================================================
+   RESET E CONFIGURAÇÕES GLOBAIS
+   ===================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--bg-page);
+    color: var(--text-main);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* =====================================================================
+   CABEÇALHO (HERO SECTION)
+   ===================================================================== */
+.hero {
+    background: linear-gradient(135deg, var(--weg-blue-dark) 0%, var(--weg-blue-primary) 100%);
+    color: #FFFFFF;
+    padding: 64px 0 76px;
+    border-bottom: 5px solid var(--weg-accent);
+}
+
+.badge-local {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background-color: rgba(255, 255, 255, 0.14);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    padding: 6px 14px;
+    border-radius: 50px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    margin-bottom: 20px;
+}
+
+.badge-local .dot {
+    width: 8px;
+    height: 8px;
+    background-color: #38BDF8;
+    border-radius: 50%;
+}
+
+.hero h1 {
+    font-size: 2.4rem;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    margin-bottom: 14px;
+}
+
+.hero .subtitle {
+    font-size: 1.1rem;
+    color: #E2E8F0;
+    max-width: 750px;
+}
+
+/* =====================================================================
+   CARDS E SEÇÕES
+   ===================================================================== */
+main {
+    margin-top: -36px;
+    padding-bottom: 60px;
+}
+
+.card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    padding: 32px;
+    box-shadow: 0 4px 16px rgba(0, 59, 111, 0.06);
+}
+
+/* Card de Contexto (CentroWEG / Jaraguá do Sul) */
+.context-card {
+    border-left: 6px solid var(--weg-blue-primary);
+    margin-bottom: 48px;
+}
+
+.context-grid {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr;
+    gap: 32px;
+    align-items: center;
+}
+
+.context-card h2 {
+    color: var(--weg-blue-dark);
+    font-size: 1.5rem;
+    margin-bottom: 12px;
+}
+
+.context-card p {
+    color: var(--text-muted);
+    margin-bottom: 12px;
+}
+
+.context-card p:last-child {
+    margin-bottom: 0;
+}
+
+.tech-specs {
+    background-color: var(--weg-blue-light);
+    padding: 20px 24px;
+    border-radius: 8px;
+    border: 1px solid #C5DDF0;
+}
+
+.tech-specs h3 {
+    color: var(--weg-blue-primary);
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 12px;
+}
+
+.tech-specs ul {
+    list-style: none;
+}
+
+.tech-specs li {
+    font-size: 0.92rem;
+    padding: 6px 0;
+    border-bottom: 1px solid rgba(0, 87, 157, 0.12);
+    color: var(--text-main);
+}
+
+.tech-specs li:last-child {
+    border-bottom: none;
+}
+
+/* Seção de Explicação do Código */
+.section-block {
+    margin-bottom: 48px;
+}
+
+.section-title {
+    color: var(--weg-blue-dark);
+    font-size: 1.65rem;
+    margin-bottom: 8px;
+}
+
+.section-desc {
+    color: var(--text-muted);
+    margin-bottom: 28px;
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+}
+
+.feature-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    position: relative;
+}
+
+.feature-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 24px rgba(0, 87, 157, 0.12);
+    border-color: var(--weg-accent);
+}
+
+.step-number {
+    display: inline-block;
+    background-color: var(--weg-blue-primary);
+    color: #FFFFFF;
+    font-weight: 700;
+    font-size: 0.85rem;
+    padding: 4px 10px;
+    border-radius: 6px;
+    margin-bottom: 14px;
+}
+
+.feature-card h3 {
+    color: var(--weg-blue-dark);
+    font-size: 1.15rem;
+    margin-bottom: 10px;
+}
+
+.feature-card p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+}
+
+code {
+    font-family: 'Fira Code', monospace;
+    background-color: var(--weg-blue-light);
+    color: var(--weg-blue-dark);
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 0.88em;
+}
+
+/* Bloco de Código em Destaque */
+.code-section {
+    padding: 0;
+    overflow: hidden;
+    background-color: var(--code-bg);
+    border: none;
+}
+
+.code-header {
+    background-color: var(--weg-blue-dark);
+    color: #FFFFFF;
+    padding: 12px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.lang-tag {
+    background-color: var(--weg-accent);
+    color: #FFFFFF;
+    padding: 2px 10px;
+    border-radius: 4px;
+    font-size: 0.78rem;
+}
+
+pre {
+    padding: 24px;
+    overflow-x: auto;
+}
+
+pre code {
+    background: none;
+    color: #E2E8F0;
+    padding: 0;
+    font-size: 0.9rem;
+    line-height: 1.65;
+}
+
+/* =====================================================================
+   RODAPÉ
+   ===================================================================== */
+.footer {
+    background-color: var(--weg-blue-dark);
+    color: #FFFFFF;
+    text-align: center;
+    padding: 32px 0;
+    border-top: 4px solid var(--weg-blue-primary);
+}
+
+.footer-sub {
+    color: #94A3B8;
+    font-size: 0.85rem;
+    margin-top: 6px;
+}
+
+/* =====================================================================
+   RESPONSIVIDADE (CELULARES E TABLETS)
+   ===================================================================== */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 1.85rem;
+    }
+
+    .context-grid,
+    .cards-grid {
+        grid-template-columns: 1fr;
+    }
+}
